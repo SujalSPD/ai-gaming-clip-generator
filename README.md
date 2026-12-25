@@ -1,112 +1,39 @@
+Create a world-class personal brand banner for an ambitious technology entrepreneur.
 
+Canvas: 1500 × 500 px, ultra-wide 3:1 ratio, designed for an X profile header.
 
-\# AI Gaming Clip Generator
+CONCEPT: THE BUILDER'S MINDSET.
 
+Art direction inspired by premium Swiss editorial design, contemporary architecture, and luxury technology branding.
 
+BACKGROUND:
+Deep graphite black (#101114), subtle grain texture, sophisticated monochromatic atmosphere.
 
-A local Python project exploring AI-assisted video processing
+COMPOSITION:
+Keep the bottom-left and left-side region visually quiet to accommodate the overlapping profile photograph.
 
-for converting long gaming recordings into vertical short-form
+Place bold, oversized, beautifully typeset typography toward the center-right:
 
-content for YouTube Shorts and Instagram Reels.
+FROM IDEAS.
+TO IMPACT.
 
+Below it:
 
+SUJAL UMATE
 
-\## Features
+Small supporting line:
 
+BUILDING PRODUCTS. SOLVING PROBLEMS. THINKING BIG.
 
+VISUAL ELEMENT:
+On the far right, create a striking abstract architectural sculpture composed of interconnected geometric structures, precise metallic forms and subtle cobalt-blue elements.
 
-\- Speech transcription using OpenAI Whisper
+The sculpture should symbolize turning abstract ideas into tangible products and building something meaningful from nothing.
 
-\- GPU-accelerated processing with PyTorch and CUDA
+Use dramatic but restrained lighting, realistic material textures, elegant negative space and excellent visual balance.
 
-\- Video processing using OpenCV and FFmpeg
+The overall design should resemble an exclusive entrepreneurial publication cover created by a top international design studio.
 
-\- Short-form video rendering experiments
+No robots, no AI brains, no code screenshots, no generic technology wallpaper, no stock imagery, no watermarks.
 
-\- Caption and subtitle styling
-
-\- Facecam-aware video composition experiments
-
-
-
-\## Tech Stack
-
-
-
-\- Python 3.11
-
-\- OpenAI Whisper
-
-\- PyTorch
-
-\- CUDA
-
-\- OpenCV
-
-\- MoviePy
-
-\- FFmpeg
-
-\- ASS subtitles
-
-
-
-\## Project Status
-
-
-
-Experimental project under active development.
-
-
-
-The current implementation is a starting point. Highlight
-
-selection quality, pipeline reliability and usability remain
-
-areas for improvement.
-
-
-
-\## Hardware
-
-
-
-Developed and tested on a Windows laptop with an NVIDIA RTX
-
-5060 Laptop GPU (8 GB VRAM).
-
-
-
-GPU acceleration depends on compatible drivers and software
-
-versions.
-
-
-
-\## Setup
-
-
-
-Setup instructions and dependency versions will be documented
-
-as the project is prepared for public use.
-
-
-
-\## Future Improvements
-
-
-
-\- More accurate gaming highlight detection
-
-\- Better caption animations and visual effects
-
-\- Improved facecam handling
-
-\- A more user-friendly interface
-
-\- Reproducible installation and testing instructions
-
-
-
+Typography must be perfectly spelled, crisp and readable.
